@@ -1,0 +1,48 @@
+body {
+background-image: url("ghayle.jpg");
+background-size: cover;
+font-family: Arial;
+text-align: center;
+}
+
+.container{
+background: none;
+width: 500px
+margin: auto;
+padding: 20px;
+border-radius: 10px;
+}
+
+.profile {
+width:150px;
+border-radius:50px:
+
+}
+
+h1{
+color: #333:
+}
+
+h2{
+color:#444;
+}
+
+p{
+color:#555;
+}
+
+table{
+margin:auto;
+margin-top:10px;
+}
+
+.goal{
+background:#f4f4f4;
+padding:10px;
+margin-top:20px;
+border-radius:80px;
+}
+
+ul{
+text-align:letf;
+}
